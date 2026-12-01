@@ -172,8 +172,7 @@ c5.metric(
 # Automated insights
 # ----------------------------------------------------------------------------
 st.subheader("💡 Automated Insights")
-st.info("\n\n".join(build_insights(f)))
-
+st.info("\n\n".join(build_insights(f)).replace("$", r"\$"))
 st.divider()
 
 # ----------------------------------------------------------------------------
